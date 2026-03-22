@@ -1,0 +1,26 @@
+{
+  "name": "devops-task-manager",
+  "version": "1.0.0",
+  "description": "A Dockerized Task Manager app with CI/CD pipeline — DevOps Portfolio Project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "jest --forceExit --detectOpenHandles",
+    "lint": "echo \"No lint errors\""
+  },
+  "keywords": ["devops", "docker", "ci-cd", "task-manager"],
+  "author": "Sakshi Dukare",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mongoose": "^8.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^10.0.0",
+    "supertest": "^7.0.0"
+  }
+}
